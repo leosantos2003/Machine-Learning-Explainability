@@ -43,7 +43,7 @@ script_folder = os.path.dirname(os.path.abspath(__file__))
 image_path = os.path.join(script_folder, '1_partial_dependence.png')
 
 plt.savefig(image_path, dpi=300, bbox_inches='tight')
-print("\n--- (3) Grafh saved as '1_partial_dependence.png'! ---\n")
+print("\n--- (3) Graph saved as '1_partial_dependence.png'! ---\n")
 plt.show()
 
 feat_name = 'time_in_hospital'
@@ -53,7 +53,7 @@ script_folder = os.path.dirname(os.path.abspath(__file__))
 image_path = os.path.join(script_folder, '2_partial_dependence.png')
 
 plt.savefig(image_path, dpi=300, bbox_inches='tight')
-print("\n--- (4) Grafh saved as '2_partial_dependence.png'! ---\n")
+print("\n--- (4) Graph saved as '2_partial_dependence.png'! ---\n")
 plt.show()
 
 # simple pandas groupby showing the average readmission rate for each time_in_hospital
@@ -65,7 +65,7 @@ script_folder = os.path.dirname(os.path.abspath(__file__))
 image_path = os.path.join(script_folder, '3_all_train.png')
 
 plt.savefig(image_path, dpi=300, bbox_inches='tight')
-print("\n--- (5) Grafh saved as '3_all_train.png'! ---\n")
+print("\n--- (5) Graph saved as '3_all_train.png'! ---\n")
 plt.show()
 
 # --- SHAP VALUES ---

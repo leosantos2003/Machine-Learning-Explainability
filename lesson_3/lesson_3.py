@@ -45,7 +45,7 @@ script_folder = os.path.dirname(os.path.abspath(__file__))
 image_path = os.path.join(script_folder, '1_pickup_longitude.png')
 
 plt.savefig(image_path, dpi=300, bbox_inches='tight')
-print("\n--- (3) Grafh saved as '1_pickup_longitude.png'! ---\n")
+print("\n--- (3) Graph saved as '1_pickup_longitude.png'! ---\n")
 plt.show()
 
 # for feat_name in base_features:
@@ -61,7 +61,7 @@ PartialDependenceDisplay.from_estimator(first_model, val_X, f_names, ax=ax)
 script_folder = os.path.dirname(os.path.abspath(__file__))
 image_path = os.path.join(script_folder, '2_2d_partial_dependence.png')
 plt.savefig(image_path, dpi=300, bbox_inches='tight')
-print("\n--- (4) Grafh saved as '2_2d_partial_dependence.png'! ---\n")
+print("\n--- (4) Graph saved as '2_2d_partial_dependence.png'! ---\n")
 plt.show()
 
 # --- ADDING ABSOLUTE DISTANCE VALUES ---
@@ -87,5 +87,5 @@ script_folder = os.path.dirname(os.path.abspath(__file__))
 image_path = os.path.join(script_folder, '3_pickup_longitude.png')
 
 plt.savefig(image_path, dpi=300, bbox_inches='tight')
-print("\n--- (5) Grafh saved as '3_pickup_longitude.png'! ---\n")
+print("\n--- (5) Graph saved as '3_pickup_longitude.png'! ---\n")
 plt.show()
